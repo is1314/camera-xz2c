@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- FORK: vivo 风格变焦胶囊底 -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle" >
+    <corners android:radius="18dp" />
+    <solid android:color="#4D000000" />
+</shape>

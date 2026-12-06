@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- FORK: 底部渐变遮罩，作用同 vivo_fade_top（模式条 / 快门压在取景画面上时的可读性底衬）。 -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <gradient
+        android:angle="90"
+        android:endColor="#00000000"
+        android:startColor="#C0000000" />
+</shape>

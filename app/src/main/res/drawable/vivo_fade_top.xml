@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- FORK: 顶部渐变遮罩。16:9 / 1:1 画幅时预览上下黑边变窄，顶栏图标会压到取景画面上，
+     加一层从深到透的渐变，保证图标始终可读（vivo 也是同样的处理）。 -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <gradient
+        android:angle="270"
+        android:endColor="#00000000"
+        android:startColor="#B3000000" />
+</shape>
