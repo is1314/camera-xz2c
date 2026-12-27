@@ -27,6 +27,7 @@ jobs:
       - name: Build debug apk
         run: |
           chmod +x gradlew
+          sed -i 's/\r$//' gradlew gradle/wrapper/gradle-wrapper.properties || true
           ./gradlew assembleDebug --no-daemon --stacktrace
       - uses: actions/upload-artifact@v4
         with:
