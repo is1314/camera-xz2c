@@ -4471,8 +4471,8 @@ public class MainActivity extends AppCompatActivity implements PreferenceFragmen
     public void clickedGallery(View view) {
         if( MyDebug.LOG )
             Log.d(TAG, "clickedGallery");
-        // FORK v7.1: 先进应用内回看，目录为空时 VivoPhotoViewer 自己退回系统图库
-        net.sourceforge.opencamera.ui.VivoPhotoViewer.open(this);
+        // PATCH: 缩略图固定跳系统图库（不再走应用内相册）
+        openSystemGalleryFork();
     }
 
     /** FORK v7.1: 供 ui 子包调用（StorageUtils.openGallery() 是包内可见） */
